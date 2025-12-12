@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Fléshi - Feed
+{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+{% endblock %}
+
+{% block body %}
+    {% include "navbar.html" %}
+<h1 class="feed-title">Feed Principal</h1>
+
+<div class="feed-grid">
+    {% for photo in photos %}
+    <a href="{{ url_for('profile', user_id=photo.user_id) }}" class="feed-item">
+        <img src="{{ url_for('static', filename='posts_photos/' ~ photo.file_name) }}" alt="{{ photo.file_name }}">
+    </a>
+    {% endfor %}
+</div>
+
+
+{% endblock %}

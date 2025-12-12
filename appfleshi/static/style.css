@@ -1,0 +1,129 @@
+
+
+.navbar-fleshi {
+    width: 100%;
+    background: rgba(207, 182, 139, 0.9);
+    padding: 12px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+
+}
+
+.logo {
+    color: #4a2e17;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo:hover {
+    text-decoration: none;
+    color: #b99e73;
+
+
+}
+
+.nav-links a {
+    margin-left: 25px;
+    color: #4a2e17;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+
+    color: #b99e73;
+
+}
+
+.feed-title {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.feed-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 18px;
+    padding: 0 20px 40px;
+}
+
+.feed-item {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 10px;
+    display: block;
+}
+
+.feed-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .3s;
+}
+
+.feed-item img:hover {
+    transform: scale(1.06);
+}
+
+.rounded-circle {
+    margin-top: 80px;
+    object-fit: cover;
+    object-position: center;
+    align-items: start;
+
+}
+
+.btn-foto {
+    width: 18%;
+    background-color: RGB(68, 46, 9);
+    border: none;
+    color: #f3f3f3;
+    transition: 0.3s;
+}
+.btn-foto:hover {
+    background-color: #b99e73;
+}
+
+
+.btn-login {
+    width: 100%;
+    background-color: RGB(68, 46, 9);
+    border: none;
+    color: #f3f3f3;
+
+    transition: 0.3s;
+}
+
+
+.btn-login:hover {
+    background-color: #b99e73;
+}
+
+
+.feed-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.feed-user img {
+    object-fit: cover;
+}
+

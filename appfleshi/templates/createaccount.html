@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Fléshi - Criar Conta
+{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='styleCreate.css') }}">
+{% endblock %}
+
+{% block body %}
+<body>
+    <div class="foto_fundo">
+        <div class="container d-flex justify-content-center align-items-center vh-100">
+
+    <div class="form-box shadow-lg rounded-5 border">
+
+        <h2 class="login-title">Fleshi</h2>
+        <p class="paragrafo">Cadastre-se e fotografe momentos</p>
+
+
+        <form method="post">
+            {{ form.csrf_token }}
+
+            <div class="mb-3">
+                {{ form.email.label(class="form-label") }}
+                {{ form.email(class="form-control" + (" is-invalid" if form.email.errors else "")) }}
+
+                  {% if form.email.errors %}
+                    <div class="invalid-feedback">
+                        {{ form.email.errors[0] }}  {# mostra o primeiro erro; trocar para loop se quiser todos #}
+                    </div>
+                {% endif %}
+            </div>
+
+           <div class="mb-3">
+                {{ form.username.label(class="form-label") }}
+                {{ form.username(class="form-control" + (" is-invalid" if form.username.errors else "")) }}
+
+                {% if form.username.errors %}
+                    <div class="invalid-feedback">
+                        {{ form.username.errors[0] }}
+                    </div>
+                {% endif %}
+           </div>
+
+            <div class="mb-3">
+                {{ form.password.label(class="form-label") }}
+                {{ form.password(class="form-control" + (" is-invalid" if form.password.errors else "")) }}
+
+                {% if form.password.errors %}
+                    <div class="invalid-feedback">
+                        {{ form.password.errors[0] }}
+                    </div>
+                {% endif %}
+            </div>
+
+
+            <div class="mb-3">
+                {{ form.confirm_password.label(class="form-label") }}
+                {{ form.confirm_password(class="form-control" + (" is-invalid" if form.confirm_password.errors else "")) }}
+
+                {% if form.confirm_password.errors %}
+                    <div class="invalid-feedback">
+                        {{ form.confirm_password.errors[0] }}
+                    </div>
+                {% endif %}
+            </div>
+
+            {{ form.submit(class="btn-login btn w-100") }}
+        </form>
+
+        <a href="{{ url_for('homepage') }}" class="register-link">
+            Já tem uma conta? Faça login
+        </a>
+
+    </div>
+
+</div>
+    </div>
+</body>
+
+{% endblock %}

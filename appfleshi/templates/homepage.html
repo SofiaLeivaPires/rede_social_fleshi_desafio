@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Home - Fléshi
+{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="{{ url_for('static', filename='styleLogin.css') }}">
+{% endblock %}
+
+{% block body %}
+<body>
+    <div class="foto_fundo">
+
+        <div class="form-container d-flex justify-content-end align-items-center vh-100">
+            <div class="form-box shadow-lg p-5 rounded-5 border">
+
+                <form method="POST">
+                    {{ form.csrf_token }}
+
+                    <div class="mb-3">
+                        <h2 class="login-title">Fleshi</h2>
+
+                        {{ form.email.label(class="form-label") }}
+                        {{ form.email(class="form-control") }}
+
+                        {% if form.email.errors %}
+                            {% for erro in form.email.errors %}
+                            <p class="alert alert-danger" role="alert">{{ erro }}</p>
+                            {% endfor %}
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.password.label(class="form-label") }}
+                        {{ form.password(class="form-control") }}
+                    </div>
+
+                    {{ form.submit(class="btn-login btn w-100") }}
+                </form>
+
+                <a class="register-link" href="{{ url_for('createaccount') }}">Não tem uma conta? Cadastre-se.</a>
+
+            </div>
+        </div>
+
+    </div>
+{% endblock %}

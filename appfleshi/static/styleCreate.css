@@ -1,0 +1,102 @@
+.foto_fundo {
+    background-image: url("img/fotoCadastro.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+.foto_fundo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: brightness(0.8);
+    z-index: 1;
+}
+
+.foto_fundo * {
+    position: relative;
+    z-index: 2;
+}
+
+.form-box {
+    width: 400px;
+    height: 650px;
+    background-color: rgba(207, 182, 139, 0.5);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    padding: 10px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+form {
+    width: 100%;
+}
+
+
+.botaologin {
+    background-color: RGB(96, 73, 35);
+
+}
+
+body, input, button, label, a {
+    font-family: 'Poppins', sans-serif;
+    color: #4a2e17;
+
+
+}
+
+.login-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+    color: #4a2e17;
+    text-align: center;
+    align-items: start;
+}
+
+.register-link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #4a2e17;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+    color: #4a2e17;
+}
+
+
+.btn-login {
+    width: 100%;
+    background-color: RGB(68, 46, 9);
+    border: none;
+    color: #f3f3f3;
+
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #b99e73;
+}
+
+.paragrafo {
+    text-align: center;
+}
+
+.alert {
+    padding: 6px 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    width: 100%;
+    box-sizing: border-box;
+}
